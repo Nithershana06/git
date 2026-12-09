@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Nithershana, a creative developer building thoughtful digital experiences." />
+    <title>Nithershana | Creative Developer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="#top" aria-label="Back to top">
+        <span class="mark">NS</span>
+        <span>Nithershana</span>
+      </a>
+
+      <nav class="pill-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn dark small" href="mailto:hello@nithershana.dev">Let's talk</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <span class="badge"><span class="dot"></span> Available for opportunities</span>
+        <h1 id="hero-title">I build clear, thoughtful digital experiences.</h1>
+        <p class="sub">
+          Creative developer focused on elegant interfaces, accessible products, and
+          meaningful details that make technology feel effortless.
+        </p>
+        <div class="actions">
+          <a class="btn light" href="#work">View my work</a>
+          <a class="btn dark" href="#about">About me</a>
+        </div>
+
+        <div class="strip">
+          <p>Currently exploring</p>
+          <ul class="chips" aria-label="Current interests">
+            <li>Web development</li>
+            <li>UI/UX design</li>
+            <li>Creative coding</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <h2 id="work-title">Selected work</h2>
+
+        <article class="feature">
+          <span class="chip-dark">Featured project</span>
+          <h3>Responsive Portfolio Experience</h3>
+          <p>
+            A refined personal portfolio designed around strong typography, a
+            near-black palette, and a seamless experience across every screen.
+          </p>
+          <div class="chips">
+            <span class="chip-solid">HTML</span>
+            <span class="chip-solid">CSS</span>
+            <span class="chip-solid">Responsive design</span>
+          </div>
+        </article>
+
+        <div class="grid3">
+          <article class="card">
+            <span class="chip-solid">01</span>
+            <h3>Modern interface</h3>
+            <p class="muted">Clean layouts and purposeful interactions that guide attention naturally.</p>
+          </article>
+          <article class="card">
+            <span class="chip-solid">02</span>
+            <h3>Mobile-first</h3>
+            <p class="muted">Responsive systems designed to feel intentional on every device.</p>
+          </article>
+          <article class="card">
+            <span class="chip-solid">03</span>
+            <h3>Accessible by default</h3>
+            <p class="muted">Semantic structure, clear contrast, and thoughtful keyboard experiences.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About me</h2>
+        <article class="card wide">
+          <p class="lead">
+            I turn ideas into polished digital products with equal care for
+            visual design and technical detail.
+          </p>
+          <p>
+            My approach combines curiosity, structured thinking, and a strong
+            eye for design. I enjoy solving real problems, learning continuously,
+            and building experiences that are simple for people to use.
+          </p>
+        </article>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Tools &amp; skills</h2>
+        <div class="card row">
+          <ul class="chips">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Responsive Design</li>
+            <li>Git &amp; GitHub</li>
+            <li>Figma</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="hero cta">
+          <h2 id="contact-title">Have a project in mind?</h2>
+          <p class="sub">Let's create something useful and memorable together.</p>
+          <div class="actions">
+            <a class="btn light" href="mailto:hello@nithershana.dev">hello@nithershana.dev</a>
+            <a class="btn dark" href="#top">Back to top</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Nithershana. Built with care.</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
